@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pump &amp; Pause</string>
+    <string name="intro">Sammle in sieben Tagen zehn Trainingspunkte.</string>
+    <string name="day_format">Tag %1$d von %2$d</string>
+    <string name="week_over">Woche beendet</string>
+    <plurals name="actions_left">
+        <item quantity="one">%d Aktion übrig</item>
+        <item quantity="other">%d Aktionen übrig</item>
+    </plurals>
+    <string name="meter_format">%1$d / %2$d</string>
+    <string name="energy">Energie</string>
+    <string name="hunger">Hunger</string>
+    <string name="points">Trainingspunkte</string>
+    <string name="train">Pumpen</string>
+    <string name="eat">Essen</string>
+    <string name="sleep">Schlafen</string>
+    <string name="finish_week">Woche abschließen</string>
+    <string name="restart">Neu starten</string>
+    <string name="rules">Spielregeln</string>
+    <string name="close">Schließen</string>
+    <string name="status_start">Plane Training, Essen und Schlaf über sieben Tage.</string>
+    <string name="pose_ready">Bereit fürs Training</string>
+    <string name="pose_training">Training geschafft</string>
+    <string name="pose_eating">Zeit für eine Mahlzeit</string>
+    <string name="pose_resting">Zeit zur Erholung</string>
+    <string name="rules_text">Pumpe oder iss pro Tag insgesamt bis zu drei Mal.\n\nPumpen bringt einen Trainingspunkt. Es kostet 25 Energie und erhöht den Hunger um 20. Du brauchst mindestens 25 Energie und höchstens 75 Hunger.\n\nEssen senkt den Hunger um bis zu 40.\n\nSchlafen startet den nächsten Tag und bringt bis zu 55 Energie und 15 mehr Hunger. Am siebten Tag schließt du die Woche ab. Mit zehn oder mehr Punkten gewinnst du.</string>
+</resources>

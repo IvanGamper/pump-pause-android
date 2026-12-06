@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0C1C1D</color>
+    <color name="surface">#152C2D</color>
+    <color name="line">#345152</color>
+    <color name="paper">#F1FAF3</color>
+    <color name="muted">#BACFC8</color>
+    <color name="mint">#A4E5BE</color>
+    <color name="peach">#F1AF88</color>
+    <color name="gold">#FFE082</color>
+    <color name="track">#3A5555</color>
+    <color name="button_secondary">#2A4848</color>
+    <color name="button_disabled">#263A39</color>
+    <color name="text_disabled">#A0B1AE</color>
+</resources>
